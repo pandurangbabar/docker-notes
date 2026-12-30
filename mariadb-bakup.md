@@ -47,13 +47,13 @@ The backup file is saved on the Ubuntu host machine, not inside the Docker conta
 Check whether the backup file exists:
 
 ```bash
-ls -lh /media/pandurang/Skilfulcode/Work/Clients/ShawnRobertson/hurst2/db/local/local_db_30dec.sql
+ls -lh /media/pandurang/db/local/local_db_30dec.sql
 ```
 
 Check the beginning of the SQL file:
 
 ```bash
-head -n 20 /media/pandurang/Skilfulcode/Work/Clients/ShawnRobertson/hurst2/db/local/local_db_30dec.sql
+head -n 20 /media/pandurang/db/local/local_db_30dec.sql
 ```
 
 ## 4. Important Notes
