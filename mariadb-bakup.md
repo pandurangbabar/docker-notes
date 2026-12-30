@@ -23,7 +23,7 @@ docker exec magento-db-1 mariadb-dump \
 | Option | Description |
 |---|---|
 | `docker exec` | Execute a command inside a running Docker container. |
-| `hurst2-db-1` | MariaDB Docker container name. |
+| `magento-db-1` | MariaDB Docker container name. |
 | `mariadb-dump` | Export the database into an SQL file. |
 | `-u magento` | Database username. |
 | `-pmagento` | Database password. |
