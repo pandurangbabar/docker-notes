@@ -7,7 +7,7 @@ Use the following command to take a backup of the Magento database running insid
 ### Command
 
 ```bash
-docker exec hurst2-db-1 mariadb-dump \
+docker exec magento-db-1 mariadb-dump \
     -u magento \
     -pmagento \
     --single-transaction \
