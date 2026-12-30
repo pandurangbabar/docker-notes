@@ -65,7 +65,7 @@ head -n 20 core_config_data_30dec.sql
 ## 4. Important Notes
 
 - Ensure the MariaDB Docker container is running.
-- Replace `catalog_product_entity` with the required table name.
+- Replace `core_config_data` with the required table name.
 - Specify the database name before the table names.
 - The backup file is saved on the Ubuntu host machine, not inside the Docker container.
 - `--single-transaction` is recommended for InnoDB tables.
