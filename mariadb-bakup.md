@@ -15,7 +15,7 @@ docker exec hurst2-db-1 mariadb-dump \
     --routines \
     --triggers \
     magento \
-    > /media/pandurang/Skilfulcode/Work/Clients/ShawnRobertson/hurst2/db/local/local_db_30dec.sql
+    > /media/pandurang/db/local/local_db_30dec.sql
 ```
 
 ### Command Explanation
