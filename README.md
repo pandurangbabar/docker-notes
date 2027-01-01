@@ -5,8 +5,6 @@ I am an Expert Magento 2 Developer. For Magento 2 development help, please conta
 ```text
 pandurangmbabar5@gmail.com
 ```
-
-
 ---
 
 ## Docker Notes
