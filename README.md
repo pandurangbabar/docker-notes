@@ -1,11 +1,8 @@
-
 ## Contact
 
 I am an Expert Magento 2 Developer. For Magento 2 development help, please contact me via email.
-```text
-pandurangmbabar5@gmail.com
-```
----
+
+Email: `pandurangmbabar5@gmail.com`
 
 ## Docker Notes
 
