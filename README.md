@@ -3,11 +3,8 @@
 
 I am an Expert Magento 2 Developer. For Magento 2 development help, please contact me via email.
 
-**Email:**
+'pandurangmbabar5@gmail.co''
 
-```text
-pandurangmbabar5@gmail.com
-```
 
 ---
 
